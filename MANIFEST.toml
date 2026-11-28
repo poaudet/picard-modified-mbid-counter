@@ -1,5 +1,6 @@
 name = "Modified MBID Counter"
-version = "0.1.0"
-api_versions = ["3.0"]
+version = "1.0.0"
+api = ["3.0"]
 description = "Counts changes to MusicBrainz release group and album IDs across linked files on an album."
 authors = ["poaudet"]
+uuid = "4b03b6c2-3550-4fd5-a20e-be6c80d38633"
